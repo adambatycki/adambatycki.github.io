@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adam Batycki (1886–1970) – Malarz i Architekt</title>
+    <style>
+        :root {
+            --bg: #f9f7f4;
+            --surface: #ffffff;
+            --text: #1f1d1b;
+            --muted: #635e58;
+            --accent: #6e422b;
+            --border: #e4ded4;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .container {
+            max-width: 740px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            width: 100%;
+        }
+        header {
+            padding: 4.5rem 0 2.5rem;
+            border-bottom: 1px solid var(--border);
+            text-align: center;
+        }
+        .years {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 0.85rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.7rem;
+        }
+        h1 {
+            font-size: 2.5rem;
+            font-weight: normal;
+            letter-spacing: 0.02em;
+            margin-bottom: 0.5rem;
+        }
+        .role {
+            font-size: 1.12rem;
+            font-style: italic;
+            color: var(--muted);
+        }
+        main {
+            flex: 1;
+            padding: 3rem 0 4rem;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 2.2rem;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 1.3rem;
+            font-weight: normal;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid var(--border);
+        }
+        p {
+            margin-bottom: 1.1rem;
+        }
+        p:last-child {
+            margin-bottom: 0;
+        }
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem 2rem;
+            margin-top: 0.5rem;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 0.95rem;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+        a:hover {
+            border-bottom-color: var(--accent);
+        }
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 1.8rem 0;
+            text-align: center;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+        @media (max-width: 600px) {
+            header {
+                padding: 3rem 0 2rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            .card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="years">1886–1970</div>
+            <h1>Adam Batycki</h1>
+            <div class="role">Malarz i architekt związany z Poznaniem</div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="card">
+                <h2>O twórcy</h2>
+                <p>
+                    Adam Batycki (1886–1970) – polski malarz i architekt, którego życie oraz działalność artystyczna i zawodowa były związane z Poznaniem i Wielkopolską.
+                </p>
+                <p>
+                    <em>Tutaj możesz wkleić krótki, syntetyczny opis życiorysu – najważniejsze informacje o wykształceniu, twórczości malarskiej i architektonicznej.</em>
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Źródła i informacje</h2>
+                <p>
+                    Szczegółowy biogram wraz z bibliografią dostępny jest w encyklopedii internetowej:
+                </p>
+                <div class="links">
+                    <a href="https://pl.wikipedia.org/wiki/Adam_Batycki" target="_blank" rel="noopener">
+                        Adam Batycki na polskiej Wikipedii &rarr;
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            Strona informacyjna &bull; Opieka nad materiałami: Jan Batycki
+        </div>
+    </footer>
+
+</body>
+</html>
