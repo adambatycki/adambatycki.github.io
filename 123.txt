@@ -1,0 +1,47 @@
+ Volume in drive C has no label.
+ Volume Serial Number is B8F0-1F7D
+
+ Directory of c:\Users\hpLAP\Desktop\ADAM BATYCKI
+
+07.12.2026  08:46    <DIR>          .
+07.12.2026  08:43    <DIR>          ..
+07.12.2026  08:46                 0 123.txt
+07.12.2026  08:14           215ÿ420 autoportret.jpg
+07.12.2026  08:22           182ÿ863 cerkiew.jpg
+07.12.2026  08:15         1ÿ134ÿ613 CZORSZTYN.jpg
+07.12.2026  08:19           295ÿ694 Droga pod Reglami.jpg
+07.12.2026  08:43           169ÿ227 Dziedziniec z fontann¥. Fara poznaäska.jpg
+07.12.2026  08:43           345ÿ779 Fara w Kazimierzu.jpg
+07.12.2026  08:05             4ÿ906 index.html
+07.12.2026  08:13           453ÿ176 Kobieta na ˆawce w parku, 1919.jpg
+07.12.2026  08:38           229ÿ514 kosci¢ˆ 2.jpg
+07.12.2026  08:38           241ÿ976 kosci¢ˆ.jpg
+07.12.2026  08:24           269ÿ272 Ko˜ci¢ˆ oo. Dominikan¢w pw. Bo¾ego Ciaˆa we Lwowie.jpg
+07.12.2026  08:21           900ÿ131 Ko˜ci¢ˆ —w. Marcina w Grywaˆdzie.jpg
+07.12.2026  08:22           285ÿ543 Ko˜ci¢ˆ ˜˜. Jan¢w w Toruniu.jpg
+07.12.2026  08:25           253ÿ219 Ko˜ci¢ˆek (Liszkowo).jpg
+07.12.2026  08:14           690ÿ451 Mgˆa w Tatrach.jpg
+07.12.2026  08:28           670ÿ224 MORSKIE OKO 2.jpg
+07.12.2026  08:17           409ÿ915 Morskie Oko.jpg
+07.12.2026  08:18         1ÿ909ÿ313 Mˆoda Hucuˆka.jpg
+07.12.2026  08:26           267ÿ509 Mˆoda Kobieta.jpg
+07.12.2026  08:17         2ÿ561ÿ667 Mˆody hucuˆ.jpg
+07.12.2026  08:26           200ÿ505 Mˆody m©¾czyzna.jpg
+07.12.2026  08:15         1ÿ066ÿ900 Panorama Lwowa.jpg
+07.12.2026  08:34           505ÿ107 pejzarz srodzziemnomorski.png
+07.12.2026  08:22           732ÿ460 Pejza¾ zimowy.jpg
+07.12.2026  08:17         1ÿ384ÿ013 Pla¾a w Sopocie.jpg
+07.12.2026  08:15         1ÿ138ÿ001 POTOK SZKLARKA.jpg
+07.12.2026  08:13           303ÿ569 PRZED WROTAMI KONSTANTYNOWSKIMI CYTADELI WARSZAWSKIEJ, 1919.jpg
+07.12.2026  08:26           131ÿ108 Rzeka.jpg
+07.12.2026  08:44           183ÿ158 Stary Ko˜ci¢ˆek.jpg
+07.12.2026  08:21         1ÿ422ÿ835 SZAAS W GàRACH.jpg
+07.12.2026  08:18           451ÿ566 Wawel - Kurza Stopka.jpg
+07.12.2026  08:19         1ÿ561ÿ669 Widok na Giewont.jpg
+07.12.2026  08:23           260ÿ173 Wiejska dziewczyna szyj¥ca.jpg
+07.12.2026  08:18         1ÿ314ÿ310 Willa na Soˆaczu w Poznaniu.jpg
+07.12.2026  08:16           415ÿ017 Zauˆek.jpg
+07.12.2026  08:14           702ÿ897 Zimowy widok na Ko˜cielec z Hali G¥sienicowej.jpg
+07.12.2026  08:44           739ÿ605 Zmarzˆy Staw pod Zawratem.jpg
+              38 File(s)     24ÿ003ÿ305 bytes
+               2 Dir(s)  112ÿ716ÿ361ÿ728 bytes free
